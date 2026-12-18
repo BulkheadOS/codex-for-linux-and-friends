@@ -1,8 +1,8 @@
 {
   "arch": "arm64",
   "url": "https://persistent.oaistatic.com/codex-app-prod/Codex.dmg",
-  "etag": "0x8DED40B19F1DC95",
-  "lastModified": "Sat, 27 Jun 2026 05:15:27 GMT",
-  "contentLength": 529667527,
+  "etag": "\"0x8DF5C643C728EC0\"",
+  "lastModified": "Thu, 17 Dec 2026 17:36:09 GMT",
+  "contentLength": 602866764,
   "contentType": "application/x-apple-diskimage"
 }
